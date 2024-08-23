@@ -19,41 +19,21 @@ repo {
 courses {
   new {
     // Do not remove this fallback course!
-    name = "jda"
-    microlessons {
-      // add microlessons here, in the order they should be delivered
-      mls.whatIsJava
-      mls.setup
-      mls.writingYourFirstJavaApp
-      mls.runningYourFirstJavaApp
-      // You can make course-specific adjustments using a syntax like this:
-      mls.variableDeclaration
-    }
-  }
-  new {
-    // Do not remove this fallback course!
-    name = "jsc"
-    microlessons {
-      // add microlessons here, in the order they should be delivered
-      mls.whatIsJava
-      mls.setup
-      mls.writingYourFirstJavaApp
-      mls.runningYourFirstJavaApp
-      // You can make course-specific adjustments using a syntax like this:
-      mls.variableDeclaration
-    }
-  }
-  new {
-    // Do not remove this fallback course!
     name = "fallback"
     microlessons {
       // add microlessons here, in the order they should be delivered
       mls.whatIsJava
       mls.setup
       mls.writingYourFirstJavaApp
-      mls.runningYourFirstJavaApp
-      // You can make course-specific adjustments using a syntax like this:
-      mls.variableDeclaration
+      mls.variableInitialization
+      mls.primitiveDataTypes
+      mls.workingWithNumbers
+      mls.primitiveVsObjectTypes
+      mls.theStringDataType
+      mls.convertingBetweenDataTypes
+      mls.dataTypesAndVariablesPractice
+      mls.practiceSolution
+      mls.theFourPrinciplesofOop
     }
   }
 }

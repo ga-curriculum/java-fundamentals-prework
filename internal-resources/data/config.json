@@ -10,118 +10,6 @@
   },
   "courses": [
     {
-      "name": "jda",
-      "logoUrl": "",
-      "microlessons": [
-        {
-          "friendlyName": "What Is Java?",
-          "dirName": "what-is-java",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Setup",
-          "dirName": "setup",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Writing Your First Java App",
-          "dirName": "writing-your-first-java-app",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Running Your First Java App",
-          "dirName": "running-your-first-java-app",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Variable Declaration",
-          "dirName": "variable-declaration",
-          "type": "Content",
-          "videoUrl": ""
-        }
-      ],
-      "isHeaderShown": true,
-      "isHeaderModuleNavShown": true,
-      "isHeaderHomeNavShown": true,
-      "isHeaderMicrolessonNavShown": true,
-      "isHeaderNavSettingsShown": true,
-      "isFooterCopyrightShown": true,
-      "isFooterLessonNavShown": true,
-      "isStickyNavSettingShown": true,
-      "isStickyNavAllowed": true,
-      "isFixedNavAllowed": true,
-      "isStickyNavDefault": true,
-      "isStickyNavForcedDefault": false,
-      "isFixedNavForcedDefault": false,
-      "isDarkModeSettingShown": true,
-      "isDarkModeAllowed": true,
-      "isLightModeAllowed": true,
-      "isLightModeDefault": true,
-      "isLightModeForcedDefault": false,
-      "isDarkModeForcedDefault": false,
-      "isActivityTimeShown": true
-    },
-    {
-      "name": "jsc",
-      "logoUrl": "",
-      "microlessons": [
-        {
-          "friendlyName": "What Is Java?",
-          "dirName": "what-is-java",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Setup",
-          "dirName": "setup",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Writing Your First Java App",
-          "dirName": "writing-your-first-java-app",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Running Your First Java App",
-          "dirName": "running-your-first-java-app",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Variable Declaration",
-          "dirName": "variable-declaration",
-          "type": "Content",
-          "videoUrl": ""
-        }
-      ],
-      "isHeaderShown": true,
-      "isHeaderModuleNavShown": true,
-      "isHeaderHomeNavShown": true,
-      "isHeaderMicrolessonNavShown": true,
-      "isHeaderNavSettingsShown": true,
-      "isFooterCopyrightShown": true,
-      "isFooterLessonNavShown": true,
-      "isStickyNavSettingShown": true,
-      "isStickyNavAllowed": true,
-      "isFixedNavAllowed": true,
-      "isStickyNavDefault": true,
-      "isStickyNavForcedDefault": false,
-      "isFixedNavForcedDefault": false,
-      "isDarkModeSettingShown": true,
-      "isDarkModeAllowed": true,
-      "isLightModeAllowed": true,
-      "isLightModeDefault": true,
-      "isLightModeForcedDefault": false,
-      "isDarkModeForcedDefault": false,
-      "isActivityTimeShown": true
-    },
-    {
       "name": "fallback",
       "logoUrl": "",
       "microlessons": [
@@ -144,14 +32,56 @@
           "videoUrl": ""
         },
         {
-          "friendlyName": "Running Your First Java App",
-          "dirName": "running-your-first-java-app",
+          "friendlyName": "Variable Initialization",
+          "dirName": "variable-initialization",
           "type": "Content",
           "videoUrl": ""
         },
         {
-          "friendlyName": "Variable Declaration",
-          "dirName": "variable-declaration",
+          "friendlyName": "Primitive Data Types",
+          "dirName": "primitive-data-types",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Working With Numbers",
+          "dirName": "working-with-numbers",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Primitive vs. Object Types",
+          "dirName": "primitive-vs-object-types",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "The String Data Type",
+          "dirName": "the-string-data-type",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Converting Between Data Types",
+          "dirName": "converting-between-data-types",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Data Types and Variables Practice",
+          "dirName": "data-types-and-variables-practice",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "Practice Solution",
+          "dirName": "practice-solution",
+          "type": "Content",
+          "videoUrl": ""
+        },
+        {
+          "friendlyName": "The Four Principles of OOP",
+          "dirName": "the-four-principles-of-oop",
           "type": "Content",
           "videoUrl": ""
         }

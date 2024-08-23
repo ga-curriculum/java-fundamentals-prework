@@ -1,9 +1,7 @@
 <h1>
-  <span class="headline">Intro to Java</span>
+  <span class="headline">Java Development Apprenticeship Prework</span>
   <span class="subhead">What is Java?</span>
 </h1>
-
-**Learning objective**: By the end of this lesson, students will be able to describe the role of Java in software development, some of its unique qualities as a language, and its significance in the software industry.
 
 <div class="timed-section">
   <h2>What is Java?</h2>
