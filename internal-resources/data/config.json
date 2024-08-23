@@ -4,8 +4,8 @@
     "name": "modular-curriculum-all-courses"
   },
   "repo": {
-    "friendlyName": "Intro to Java",
-    "name": "intro-to-java",
+    "friendlyName": "Java Development Apprenticeship Prework",
+    "name": "java-development-apprenticeship-prework",
     "type": "Lesson"
   },
   "courses": [
