@@ -12,7 +12,7 @@ Take 15 minutes and complete the **Setup** and **Exercise** steps below.
 
 ## Setup
 
-Open the <code class="filepath">src/main/java/Variables.java</code> file in replit. It contains the exercises you'll need to complete.
+Open the <code class="filepath">src/main/java/Variables.java</code> file in Replit. It contains the exercises you'll need to complete.
 
 ## Exercise
 
