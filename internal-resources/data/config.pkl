@@ -20,6 +20,8 @@ courses {
   new {
     // Do not remove this fallback course!
     name = "fallback"
+    isHeaderModuleNavShown = false
+    isFooterLessonNavShown = false
     microlessons {
       // add microlessons here, in the order they should be delivered
       mls.whatIsJava
