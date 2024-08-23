@@ -54,7 +54,7 @@ The `byte`, `short`, and `float` types can be useful in memory-constrained envir
 
 The `long` type can represent a larger range of numbers than the `int` data type. Integer literals that end in an `l` or `L` will be of type `long`.  When implementing these, the capital `L` is preferred over `l` because of how similar `l` can look to the `1` digit.
 
-The `float` type implements the [single-precision 32-bit IEEE 754 floating point format](https://en.wikipedia.org/wiki/Single-precision_floating-point_format) standard, and the `double` type implements the [double-precision 64-bit IEEE 754 floating point format](https://en.wikipedia.org/wiki/Single-precision_floating-point_format) standard.
+The `float` type implements the [single-precision 32-bit IEEE 754 floating point format](https://en.wikipedia.org/wiki/Single-precision_floating-point_format) standard, and the `double` type implements the [double-precision 64-bit IEEE 754 floating point format](https://en.wikipedia.org/wiki/Double-precision_floating-point_format) standard.
 
 The IEEE 754 standard is complex, and its intricacies are largely out of the scope of this lecture. That said, you will see some of those intricacies while exploring these data types more.
 
