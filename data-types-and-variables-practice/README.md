@@ -12,10 +12,10 @@ Take 15 minutes and complete the **Setup** and **Exercise** steps below.
 
 ## Setup
 
-Open the <code class="filepath">src/main/java/Variables.java</code> file in replit. It contains the exercises you'll need to complete
+Open the <code class="filepath">src/main/java/Variables.java</code> file in replit. It contains the exercises you'll need to complete.
 
 ## Exercise
 
-Complete each commented TODO note in the code you just copied. As you fix each line of code ensure you un-comment the line.
+Complete each commented `// TODO:` note in the <code class="filepath">src/main/java/Variables.java</code> file. As you fix each line of code, ensure you un-comment the line.
 
 If you get stuck, the next page has a solution.
