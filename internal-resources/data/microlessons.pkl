@@ -79,7 +79,7 @@ practiceSolution = new Template.Microlesson {
   videoUrl = ""
 }
 
-theFourPrinciplesofOop = new Template.Microlesson {
+theFourPrinciplesOfOop = new Template.Microlesson {
   friendlyName = "The Four Principles of OOP"
   dirName = "the-four-principles-of-oop"
   type = "Content"

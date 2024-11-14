@@ -4,92 +4,296 @@
     "name": "modular-curriculum-all-courses"
   },
   "repo": {
-    "friendlyName": "Java Development Apprenticeship Prework",
-    "name": "java-development-apprenticeship-prework",
-    "type": "Lesson"
+    "friendlyName": "Java Fundamentals Prework",
+    "name": "java-fundamentals-prework",
+    "type": "Lesson",
+    "about": "",
+    "starterCode": "",
+    "solutionCode": "",
+    "deployedSite": ""
   },
   "courses": [
     {
       "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
       "logoUrl": "",
       "microlessons": [
         {
           "friendlyName": "What Is Java?",
           "dirName": "what-is-java",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "Setup",
           "dirName": "setup",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "Writing Your First Java App",
           "dirName": "writing-your-first-java-app",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "Variable Initialization",
           "dirName": "variable-initialization",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "Primitive Data Types",
           "dirName": "primitive-data-types",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "Working With Numbers",
           "dirName": "working-with-numbers",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "Primitive vs. Object Types",
           "dirName": "primitive-vs-object-types",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "The String Data Type",
           "dirName": "the-string-data-type",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "Converting Between Data Types",
           "dirName": "converting-between-data-types",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "Data Types and Variables Practice",
           "dirName": "data-types-and-variables-practice",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "Practice Solution",
           "dirName": "practice-solution",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         },
         {
           "friendlyName": "The Four Principles of OOP",
           "dirName": "the-four-principles-of-oop",
           "type": "Content",
-          "videoUrl": ""
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
         }
       ],
       "isHeaderShown": true,
       "isHeaderModuleNavShown": false,
       "isHeaderHomeNavShown": true,
       "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": false,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "jcd",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "What Is Java?",
+          "dirName": "what-is-java",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Writing Your First Java App",
+          "dirName": "writing-your-first-java-app",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Variable Initialization",
+          "dirName": "variable-initialization",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Primitive Data Types",
+          "dirName": "primitive-data-types",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Working With Numbers",
+          "dirName": "working-with-numbers",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Primitive vs. Object Types",
+          "dirName": "primitive-vs-object-types",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "The String Data Type",
+          "dirName": "the-string-data-type",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Converting Between Data Types",
+          "dirName": "converting-between-data-types",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Data Types and Variables Practice",
+          "dirName": "data-types-and-variables-practice",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "Practice Solution",
+          "dirName": "practice-solution",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        },
+        {
+          "friendlyName": "The Four Principles of OOP",
+          "dirName": "the-four-principles-of-oop",
+          "type": "Content",
+          "skill": "",
+          "learningObjective": "",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 0
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": false,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
       "isHeaderNavSettingsShown": true,
       "isFooterCopyrightShown": true,
       "isFooterLessonNavShown": false,

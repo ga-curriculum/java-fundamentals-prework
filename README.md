@@ -1,6 +1,6 @@
 <h1>
   <span class="prefix"></span>
-  <span class="headline">Java Development Apprenticeship Prework</span>
+  <span class="headline">Java Fundamentals Prework</span>
 </h1>
 
 ## About

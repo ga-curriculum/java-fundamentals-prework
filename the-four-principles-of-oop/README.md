@@ -1,5 +1,5 @@
 <h1>
-  <span class="headline">Java Development Apprenticeship Prework</span>
+  <span class="headline">Java Fundamentals Prework</span>
   <span class="subhead">The Four Principles of OOP</span>
 </h1>
 
@@ -36,15 +36,13 @@ Abstraction allows developers to focus on their code at a higher level, without 
 
 ### Encapsulation
 
-Encapsulation is related to abstraction but goes a step further. Not only does the average user not need access to the inner workings of something to use it, but if they do have access, it may actually be harmful.
+Encapsulation is the bundling data and the methods that operate on that data into a single object.
+
+Encapsulation is also related to abstraction but goes a step further. Not only does the average user not need access to the inner workings of something to use it, but if they do have access, it may actually be harmful.
 
 You could technically start your car with a screwdriver or directly with electricity, but you really shouldn't — you might hurt yourself or damage your car. Likewise, your users don't always need direct access to sensitive parts of your code.
 
 Encapsulation ensures that when you interact with an object's data, it's done in a safe and controlled manner.
-
-![A user putting a stick in the spokes of their bike - damaging the bike and themselves. Not a great day for our user!](./assets/user-system-access.jpg)
-
-> 🙌 Image credit goes to [this article](https://dev.to/charanrajgolla/beginners-guide---object-oriented-programming), which we highly recommend checking out when you can.
 
 ### Inheritance
 

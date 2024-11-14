@@ -10,9 +10,9 @@ import "microlessons.pkl" as mls
 
 repo {
   // This name is shown in the header nav to navigate users home
-  friendlyName = "Java Development Apprenticeship Prework"
+  friendlyName = "Java Fundamentals Prework"
   // This must match the repo name as it appears on GitHub exactly
-  name = "java-development-apprenticeship-prework"
+  name = "java-fundamentals-prework"
   type = "Lesson"
 }
 
@@ -35,7 +35,28 @@ courses {
       mls.convertingBetweenDataTypes
       mls.dataTypesAndVariablesPractice
       mls.practiceSolution
-      mls.theFourPrinciplesofOop
+      mls.theFourPrinciplesOfOop
+    }
+  }
+  new {
+    // Do not remove this fallback course!
+    name = "jcd"
+    isHeaderModuleNavShown = false
+    isFooterLessonNavShown = false
+    microlessons {
+      // add microlessons here, in the order they should be delivered
+      mls.whatIsJava
+      mls.setup
+      mls.writingYourFirstJavaApp
+      mls.variableInitialization
+      mls.primitiveDataTypes
+      mls.workingWithNumbers
+      mls.primitiveVsObjectTypes
+      mls.theStringDataType
+      mls.convertingBetweenDataTypes
+      mls.dataTypesAndVariablesPractice
+      mls.practiceSolution
+      mls.theFourPrinciplesOfOop
     }
   }
 }

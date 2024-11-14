@@ -1,5 +1,5 @@
 <h1>
-  <span class="headline">Java Development Apprenticeship Prework</span>
+  <span class="headline">Java Fundamentals Prework</span>
   <span class="subhead">Writing Your First Java App</span>
 </h1>
 
