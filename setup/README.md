@@ -10,4 +10,4 @@
 
 Navigate to [this replit](https://replit.com/@ga-prework/Java-Prework-Hello-friend?v=1#src/main/java/README.md) and follow the instructions on the page.
 
-When you have the `src/main/java/Main.java` file open in replit, you're ready to write your first Java code!
+When you have the `src/main/java/Main.java` file open in replit, you're ready to write your first Java app!
