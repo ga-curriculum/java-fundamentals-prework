@@ -37,8 +37,8 @@ This module introduces the fundamentals of Java programming as an async pre-work
 
 ### Course landing pages
 
-- [JCD - Java Career Development Program](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/java-fundamentals-prework/canvas-landing-pages/jcd.html)
-- [Fallback](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/java-fundamentals-prework/canvas-landing-pages/fallback.html)
+- [JCD - Java Career Development Program](https://ga-curriculum.github.io/java-fundamentals-prework/canvas-landing-pages/jcd.html)
+- [Fallback](https://ga-curriculum.github.io/java-fundamentals-prework/canvas-landing-pages/fallback.html)
 
 ### Resources
 
@@ -48,4 +48,4 @@ This module introduces the fundamentals of Java programming as an async pre-work
 
 ---
 
-**Find a 👾 bug 👾 or have suggestions? [Let us know](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/module-feedback.html)!**
+**Find a 👾 bug 👾 or have suggestions? [Let us know](https://ga-curriculum.github.io/universal-resources-internal/module-feedback.html)!**
